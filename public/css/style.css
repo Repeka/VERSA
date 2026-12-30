@@ -944,3 +944,23 @@ body.welcome {
 }
 
 
+/* ---------- White welcome page ---------- */
+body.welcome {
+  --bg: #ffffff; --surface: #ffffff; --surface-2: #efefef; --border: #dbdbdb;
+  --text: #262626; --muted: #555555; --link: #00376b;
+  --glass: rgba(255, 255, 255, 0.75);
+  --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.1);
+  color-scheme: light;
+  background: #ffffff;
+}
+.welcome .welcome-bg { background: #ffffff; }
+.welcome .welcome-light { --o: 0.12; }
+.welcome .hero h1 {
+  background-image:
+    linear-gradient(110deg, transparent 42%, rgba(255, 255, 255, 0.6) 50%, transparent 58%),
+    var(--gradient);
+}
+.welcome .skip-intro { color: #262626; background: rgba(0, 0, 0, 0.05); border-color: #dbdbdb; }
+.welcome .skip-intro:hover { background: rgba(0, 0, 0, 0.1); }
+/* keeps the headline and button in front of the background */
+.welcome .hero { position: relative; z-index: 1; }
